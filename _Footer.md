@@ -1,0 +1,1 @@
+https://github.com/wjy1838256559/jQuery/wiki/_new?wiki%5Bname%5D=_Footer#
